@@ -1,0 +1,12 @@
+{
+  "week_start": "2026-11-30",
+  "layers": {
+    "gws": {
+      "name": "Groundwater storage percentile",
+      "url": "https://nasagrace.unl.edu/globaldata/20261130/GRACE_GWS_EU_20261130.png",
+      "file": "gws.png",
+      "bytes": 211387,
+      "sha256": "0128d67fdd059c379586e63d086f926fbd41cc3c60008da420c6ce1483f52330"
+    }
+  }
+}
